@@ -8,6 +8,11 @@ namespace Wba.WebShop.Core.Entities
 {
     public class Sweets
     {
-
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Flavor { get; set; }
+        public int Calories { get; set; }
+        public decimal Price { get; set; }
+        public bool IsAvailable { get; set; }
     }
 }
