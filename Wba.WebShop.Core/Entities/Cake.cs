@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Wba.WebShop.Core.Entities
 {
-    public class Cakes
+    public class Cake
     {
         public int Id { get; set; }
         public string Name { get; set; }
