@@ -14,5 +14,6 @@ namespace Wba.WebShop.Core.Entities
         public int Calories { get; set; }
         public decimal Price { get; set; }
         public bool IsAvailable { get; set; }
+        public string IceCreamImage { get; set; }
     }
 }

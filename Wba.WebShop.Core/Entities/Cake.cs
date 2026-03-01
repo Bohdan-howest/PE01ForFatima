@@ -15,5 +15,6 @@ namespace Wba.WebShop.Core.Entities
         public int Weight { get; set; }
         public decimal Price { get; set; }
         public bool IsAvailable { get; set; }
+        public string CakeImage { get; set; }
     }
 }
