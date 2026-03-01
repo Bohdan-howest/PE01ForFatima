@@ -15,9 +15,33 @@ namespace Wba.WebShop.Core.Repositories
         {
             Sweets = new List<Sweet>
             {
-                new Sweet{ Id = 1, Name = "Ferrero Rosher", Flavor = "Milk chocolate", Price = 10m, IsAvailable = true  },
-                new Sweet{ Id = 2, Name = "Rafaello", Flavor = "White chocolate", Price = 10m, IsAvailable = true  },
-                new Sweet{ Id = 3, Name = "Roshen", Flavor = "Fine chocolate", Price = 10m, IsAvailable = true  }
+                new Sweet
+                { 
+                    Id = 1, 
+                    Name = "Ferrero Rosher", 
+                    Flavor = "Milk chocolate", 
+                    Price = 10m, 
+                    IsAvailable = true,
+                    SweetImage = "ferreroRocher.jpg"
+                },
+                new Sweet
+                { 
+                    Id = 2, 
+                    Name = "Rafaello", 
+                    Flavor = "White chocolate", 
+                    Price = 10m, 
+                    IsAvailable = true,
+                    SweetImage = "rafaello.jpg"
+                },
+                new Sweet
+                { 
+                    Id = 3, 
+                    Name = "Roshen", 
+                    Flavor = "Fine chocolate", 
+                    Price = 10m, 
+                    IsAvailable = true,
+                    SweetImage = "roshen.jpg"
+                }
             };
         }
 
