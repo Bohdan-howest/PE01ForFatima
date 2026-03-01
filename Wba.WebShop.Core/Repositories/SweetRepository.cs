@@ -20,5 +20,11 @@ namespace Wba.WebShop.Core.Repositories
                 new Sweet{ Id = 3, Name = "Roshen", Flavor = "Fine chocolate", Price = 10m, IsAvailable = true  }
             };
         }
+
+        //gets a sweet by id
+        public Sweet GetSweetById(int sweetId)
+        {
+            return Sweets.FirstOrDefault(s => s.Id == sweetId);
+        }
     }
 }
