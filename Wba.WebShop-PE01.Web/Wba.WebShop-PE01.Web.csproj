@@ -7,4 +7,8 @@
     <RootNamespace>Wba.WebShop_PE01.Web</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Wba.WebShop.Core\Wba.WebShop.Core.csproj" />
+  </ItemGroup>
+
 </Project>
