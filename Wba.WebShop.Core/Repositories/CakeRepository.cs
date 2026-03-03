@@ -11,8 +11,12 @@ namespace Wba.WebShop.Core.Repositories
     {
         public IEnumerable<Cake> Cakes { get; set; }
 
+        private readonly ManufacturerRepository _manufacturerRepository;
+
         public CakeRepository()
         {
+            _manufacturerRepository = new ManufacturerRepository();
+
             Cakes = new List<Cake>
             {
                 new Cake
@@ -24,7 +28,8 @@ namespace Wba.WebShop.Core.Repositories
                     Weight = 150,
                     Price = 5m,
                     IsAvailable = true,
-                    CakeImage = "napoleon.jpg"
+                    CakeImage = "napoleon.jpg",
+                    Manufacturer = _manufacturerRepository.Manufacturers.FirstOrDefault(m => m.Id == 1)
                 },
                 new Cake
                 {
@@ -35,7 +40,8 @@ namespace Wba.WebShop.Core.Repositories
                     Weight = 150,
                     Price = 5m,
                     IsAvailable = true,
-                    CakeImage = "honeycake.png"
+                    CakeImage = "honeycake.png",
+                    Manufacturer = _manufacturerRepository.Manufacturers.FirstOrDefault(m => m.Id == 1)
                 },
                 new Cake
                 {
@@ -46,7 +52,8 @@ namespace Wba.WebShop.Core.Repositories
                     Weight = 100,
                     Price = 7m,
                     IsAvailable = true,
-                    CakeImage = "mousse.jpg"
+                    CakeImage = "mousse.jpg",
+                    Manufacturer = _manufacturerRepository.Manufacturers.FirstOrDefault(m => m.Id == 2)
                 },
             };
         }

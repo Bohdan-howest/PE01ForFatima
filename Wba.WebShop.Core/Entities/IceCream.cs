@@ -15,5 +15,6 @@ namespace Wba.WebShop.Core.Entities
         public decimal Price { get; set; }
         public bool IsAvailable { get; set; }
         public string IceCreamImage { get; set; }
+        public IEnumerable<Manufacturer> Manufacturers { get; set; }
     }
 }
