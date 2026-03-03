@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Wba.WebShop.Core.Repositories;
+using Wba.WebShop_PE01.Web.ViewModels;
 
 namespace Wba.WebShop_PE01.Web.Controllers
 {
@@ -14,8 +15,15 @@ namespace Wba.WebShop_PE01.Web.Controllers
 
         public IActionResult Index()
         {
-            var cakes = _cakeRepository.Cakes;
-            return View();
+            var vm = new CakeIndexViewModel
+            {
+                CakeList = _cakeRepository.Cakes.Select(c => new BaseViewModel
+                {
+                    Id = c.Id,
+                    BaseName = c.Name,
+                }).ToList()
+            };
+            return View(vm);
         }
 
         public IActionResult Details(int id)

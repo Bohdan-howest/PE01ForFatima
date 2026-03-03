@@ -1,0 +1,14 @@
+﻿@model CakeIndexViewModel
+
+<h1>Cakes</h1>
+
+<ul>
+@foreach (var cake in Model.CakeList)
+{
+    <li>
+        <a asp-controller="Cake" asp-action="Details" asp-route-id="@cake.Id">
+            @cake.BaseName
+        </a>
+    </li>
+}
+</ul>
