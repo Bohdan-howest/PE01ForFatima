@@ -1,14 +1,13 @@
 ﻿@model CakeIndexViewModel
+@{
+    ViewData["Title"] = "Index";
+}
 
 <h1>Cakes</h1>
+<div class="card-group">
+    @foreach(var cake in Model.CakeList)
+    {
+        <partial name="ShowCake" model="@cake"/>
 
-<ul>
-@foreach (var cake in Model.CakeList)
-{
-    <li>
-        <a asp-controller="Cake" asp-action="Details" asp-route-id="@cake.Id">
-            @cake.BaseName
-        </a>
-    </li>
-}
-</ul>
+    }
+</div>

@@ -30,6 +30,12 @@ namespace Wba.WebShop_PE01.Web
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}");
 
+            app.MapControllerRoute(
+                name: "showCake",
+                pattern: "/{cakeId:int}",
+                defaults: new { controller = "Cakes", Action = "ShowCake" }
+                );
+
             app.Run();
         }
     }

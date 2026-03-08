@@ -1,0 +1,10 @@
+﻿@model CakeShowCakeViewModel
+
+<div class="card" style="width: 18rem;">
+    <img asp-append-version="true" src="~/images/@Model.CakeImage" class="card-img-top" alt="@Model.Name">
+
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text">€@Model.Price</p>
+    </div>
+</div>

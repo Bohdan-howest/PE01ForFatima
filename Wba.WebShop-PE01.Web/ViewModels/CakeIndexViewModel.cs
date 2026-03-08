@@ -2,6 +2,6 @@
 {
     public class CakeIndexViewModel
     {
-        public ICollection<BaseViewModel> CakeList { get; set; }
+        public ICollection<CakeShowCakeViewModel> CakeList { get; set; } = new List<CakeShowCakeViewModel>();
     }
 }
