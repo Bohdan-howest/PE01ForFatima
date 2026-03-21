@@ -44,5 +44,27 @@ namespace Wba.WebShop_PE01.Web.Controllers
 
             return View(cakesShowCakeViewModel);
         }
+
+        public IActionResult Details(int id)
+        {
+            var cake = _cakeRepository.GetCakeById(id);
+
+            if (cake == null) return NotFound();
+
+            var vm = new CakeDetailsViewModel
+            {
+                Id = cake.Id,
+                Name = cake.Name,
+                Flavor = cake.Flavor,
+                Calories = cake.Calories,
+                Weight = cake.Weight,
+                Price = cake.Price,
+                IsAvailable = cake.IsAvailable,
+                CakeImage = cake.CakeImage,
+                ManufacturerName = cake.Manufacturer?.Name
+            };
+
+            return View(vm);
+        }
     }
 }
