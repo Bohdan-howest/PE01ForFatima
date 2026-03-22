@@ -36,8 +36,18 @@ namespace Wba.WebShop_PE01.Web.Controllers
 
         public IActionResult Index()
         {
-            var iceCreams = _iceCreamRepository.IceCreams;
-            return View(iceCreams);
+            var vm = new IceCreamIndexViewModel
+            {
+                IceCreamList = _iceCreamRepository.IceCreams.Select(i => new IceCreamShowIceCreamViewModel
+                {
+                    Id = i.Id,
+                    Name = i.Name,
+                    Price = i.Price,
+                    IceCreamImage = i.IceCreamImage
+                }).ToList()
+            };
+
+            return View(vm);
         }
     }
 }

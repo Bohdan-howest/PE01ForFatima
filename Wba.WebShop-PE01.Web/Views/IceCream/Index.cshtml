@@ -1,0 +1,14 @@
+﻿@model IceCreamIndexViewModel
+
+@{
+    ViewData["Title"] = "IceCream";
+}
+
+<h1>Ice Cream</h1>
+
+<div class="card-group">
+    @foreach (var iceCream in Model.IceCreamList)
+    {
+        <partial name="_ShowIceCream" model="iceCream" />
+    }
+</div>
