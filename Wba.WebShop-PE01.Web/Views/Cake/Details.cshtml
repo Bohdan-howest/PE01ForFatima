@@ -2,11 +2,24 @@
 
 <h1>@Model.Name</h1>
 
-<img asp-append-version="true" src="~/images/@Model.CakeImage" width="250" alt="@Model.Name" />
+<div class="card" style="width: 22rem;">
+    <img asp-append-version="true"
+         src="~/images/@Model.CakeImage"
+         class="card-img-top"
+         alt="@Model.Name">
 
-<p><strong>Flavor:</strong> @Model.Flavor</p>
-<p><strong>Calories:</strong> @Model.Calories</p>
-<p><strong>Weight:</strong> @Model.Weight g</p>
-<p><strong>Price:</strong> €@Model.Price</p>
-<p><strong>Available:</strong> @(Model.IsAvailable ? "Yes" : "No")</p>
-<p><strong>Manufacturer:</strong> @Model.ManufacturerName</p>
+    <div class="card-body">
+        <h4 class="card-title">@Model.Name</h4>
+
+        <p><strong>Flavor:</strong> @Model.Flavor</p>
+        <p><strong>Calories:</strong> @Model.Calories</p>
+        <p><strong>Weight:</strong> @Model.Weight g</p>
+        <p><strong>Price:</strong> €@Model.Price</p>
+        <p><strong>Available:</strong> @(Model.IsAvailable ? "Yes" : "No")</p>
+        <p><strong>Manufacturer:</strong> @Model.ManufacturerName</p>
+
+        <a asp-controller="Cake" asp-action="Index" class="btn btn-secondary">
+            Back
+        </a>
+    </div>
+</div>

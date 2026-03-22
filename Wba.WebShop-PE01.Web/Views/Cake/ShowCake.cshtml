@@ -6,5 +6,8 @@
     <div class="card-body">
         <h5 class="card-title">@Model.Name</h5>
         <p class="card-text">€@Model.Price</p>
+        <a asp-controller="Cake" asp-action="Details" asp-route-id="@Model.Id" class="btn btn-primary">
+            View details
+        </a>
     </div>
 </div>
