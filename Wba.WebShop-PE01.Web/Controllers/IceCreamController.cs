@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Wba.WebShop.Core.Repositories;
+using Wba.WebShop_PE01.Web.ViewModels;
 
 namespace Wba.WebShop_PE01.Web.Controllers
 {
@@ -15,6 +16,21 @@ namespace Wba.WebShop_PE01.Web.Controllers
         public IActionResult Details(int id)
         {
             var iceCream = _iceCreamRepository.IceCreams.FirstOrDefault(i => i.Id == id);
+
+            if (iceCream == null) return NotFound();
+
+            var vm = new IceCreamDetailsViewModel
+            {
+                Id = id,
+                Name = iceCream.Name,
+                Flavor = iceCream.Flavor,
+                Calories = iceCream.Calories,
+                Price = iceCream.Price,
+                IsAvailable = iceCream.IsAvailable,
+                IceCreamImage = iceCream.IceCreamImage,
+                ManufacturerNames = string.Join(", ", iceCream.Manufacturers.Select(m => m.Name))
+            };
+
             return View(iceCream);
         }
 
