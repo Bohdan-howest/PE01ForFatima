@@ -1,0 +1,13 @@
+﻿@model IceCreamShowIceCreamViewModel
+
+<div class="card" style="width: 18rem;">
+    <img asp-append-version="true" src="~/images/@Model.IceCreamImage" class="card-img-top" alt="@Model.Name">
+
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text">€@Model.Price</p>
+        <a asp-controller="IceCream" asp-action="Details" asp-route-id="@Model.Id" class="btn btn-primary">
+            View details
+        </a>
+    </div>
+</div>
