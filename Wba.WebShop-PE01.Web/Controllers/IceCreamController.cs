@@ -31,7 +31,7 @@ namespace Wba.WebShop_PE01.Web.Controllers
                 ManufacturerNames = string.Join(", ", iceCream.Manufacturers.Select(m => m.Name))
             };
 
-            return View(iceCream);
+            return View(vm);
         }
 
         public IActionResult Index()
