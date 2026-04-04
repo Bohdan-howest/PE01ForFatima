@@ -36,6 +36,25 @@ namespace Wba.WebShop_PE01.Web
                 defaults: new { controller = "Cakes", Action = "ShowCake" }
                 );
 
+            app.MapControllerRoute(
+            name: "cakesSearch",
+            pattern: "Search/Cakes/{flavor}/{maxPrice}",
+            defaults: new { controller = "Search", action = "CakesByFlavorAndPrice" });
+
+            app.MapControllerRoute(
+                name: "iceCreamSearch",
+                pattern: "Search/IceCream/{available}/{maxPrice}",
+                defaults: new { controller = "Search", action = "AvailableIceCreamsByPrice" });
+
+            app.MapControllerRoute(
+                name: "sweetSearch",
+                pattern: "Search/Sweets/{manufacturer}/{available}",
+                defaults: new { controller = "Search", action = "SweetsByManufacturerAndAvailability" });
+
+            app.MapControllerRoute(
+                name: "default",
+                pattern: "{controller=Home}/{action=Index}/{id?}");
+
             app.Run();
         }
     }
