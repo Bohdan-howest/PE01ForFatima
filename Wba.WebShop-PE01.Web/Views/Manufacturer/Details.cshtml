@@ -1,0 +1,11 @@
+﻿@model ManufacturerDetailsViewModel
+
+@{
+    ViewData["Title"] = "Manufacturer details";
+}
+
+<h1>@Model.Name</h1>
+
+<p><strong>Country:</strong> @Model.Country</p>
+
+<a asp-controller="Manufacturer" asp-action="Index" class="btn btn-secondary">Back</a>
