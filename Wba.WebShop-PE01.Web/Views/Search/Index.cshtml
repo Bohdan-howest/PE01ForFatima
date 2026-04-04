@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Search";
+}
+
+<h1>Search</h1>
+
+<ul>
+    <li>
+        <a asp-controller="Search"
+           asp-action="CakesByFlavorAndPrice"
+           asp-route-flavor="Honey"
+           asp-route-maxPrice="6">
+            Show all cakes with Honey flavor cheaper than €6
+        </a>
+    </li>
+
+    <li>
+        <a asp-controller="Search"
+           asp-action="AvailableIceCreamsByPrice"
+           asp-route-available="true"
+           asp-route-maxPrice="4.50">
+            Show all available ice creams cheaper than €4.50
+        </a>
+    </li>
+
+    <li>
+        <a asp-controller="Search"
+           asp-action="SweetsByManufacturerAndAvailability"
+           asp-route-manufacturer="Ferrero"
+           asp-route-available="true">
+            Show all available sweets from Ferrero
+        </a>
+    </li>
+</ul>
