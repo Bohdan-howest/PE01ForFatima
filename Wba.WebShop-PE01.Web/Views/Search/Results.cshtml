@@ -1,0 +1,36 @@
+﻿@model SearchResultsViewModel
+
+@{
+    ViewData["Title"] = "Search results";
+}
+
+<h1>@Model.Title</h1>
+
+@if (Model.Results.Count == 0)
+{
+    <p>No results found.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Available</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Results)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.CategoryName</td>
+                    <td>€@item.Price</td>
+                    <td>@(item.IsAvailable ? "Yes" : "No")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
