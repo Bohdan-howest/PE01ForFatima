@@ -1,0 +1,18 @@
+﻿@model ManufacturerIndexViewModel
+
+@{
+    ViewData["Title"] = "Manufacturers";
+}
+
+<h1>Manufacturers</h1>
+
+<ul>
+    @foreach (var manufacturer in Model.ManufacturerList)
+    {
+        <li>
+            <a asp-controller="Manufacturer" asp-action="Details" asp-route-id="@manufacturer.Id">
+                @manufacturer.BaseName
+            </a>
+        </li>
+    }
+</ul>
