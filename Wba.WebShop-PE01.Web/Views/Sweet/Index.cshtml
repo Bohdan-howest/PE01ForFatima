@@ -1,0 +1,16 @@
+﻿@model SweetIndexViewModel
+
+@{
+    ViewData["Title"] = "Sweets";
+}
+
+<h1>Sweets</h1>
+
+<div class="row">
+    @foreach (var sweet in Model.SweetList)
+    {
+        <div class="col-md-4 mb-3">
+            <partial name="_ShowSweet" model="sweet" />
+        </div>
+    }
+</div>
