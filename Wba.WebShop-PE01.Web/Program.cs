@@ -6,16 +6,13 @@ namespace Wba.WebShop_PE01.Web
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
             builder.Services.AddControllersWithViews();
 
             var app = builder.Build();
 
-            // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
             {
                 app.UseExceptionHandler("/Home/Error");
-                // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
                 app.UseHsts();
             }
 
@@ -27,19 +24,14 @@ namespace Wba.WebShop_PE01.Web
             app.UseAuthorization();
 
             app.MapControllerRoute(
-                name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}");
-
-            app.MapControllerRoute(
                 name: "showCake",
-                pattern: "/{cakeId:int}",
-                defaults: new { controller = "Cakes", Action = "ShowCake" }
-                );
+                pattern: "{cakeId:int}",
+                defaults: new { controller = "Cake", action = "ShowCake" });
 
             app.MapControllerRoute(
-            name: "cakesSearch",
-            pattern: "Search/Cakes/{flavor}/{maxPrice}",
-            defaults: new { controller = "Search", action = "CakesByFlavorAndPrice" });
+                name: "cakesSearch",
+                pattern: "Search/Cakes/{flavor}/{maxPrice}",
+                defaults: new { controller = "Search", action = "CakesByFlavorAndPrice" });
 
             app.MapControllerRoute(
                 name: "iceCreamSearch",
