@@ -6,11 +6,14 @@
 
 <h1>Manufacturers</h1>
 
-<ul>
+<ul class="list-group mt-4" style="max-width: 500px;">
     @foreach (var manufacturer in Model.ManufacturerList)
     {
-        <li>
-            <a asp-controller="Manufacturer" asp-action="Details" asp-route-id="@manufacturer.Id">
+        <li class="list-group-item">
+            <a asp-controller="Manufacturer"
+               asp-action="Details"
+               asp-route-id="@manufacturer.Id"
+               class="text-decoration-none">
                 @manufacturer.BaseName
             </a>
         </li>
