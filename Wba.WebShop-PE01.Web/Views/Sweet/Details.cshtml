@@ -1,0 +1,26 @@
+﻿@model SweetDetailsViewModel
+
+@{
+    ViewData["Title"] = "Sweet details";
+}
+
+<h1>@Model.Name</h1>
+
+<div class="card" style="width: 22rem;">
+    <img src="~/images/@Model.SweetImage"
+         class="card-img-top"
+         style="height: 300px; object-fit: cover;"
+         alt="@Model.Name">
+
+    <div class="card-body">
+        <h4 class="card-title">@Model.Name</h4>
+        <p><strong>Flavor:</strong> @Model.Flavor</p>
+        <p><strong>Price:</strong> €@Model.Price</p>
+        <p><strong>Available:</strong> @(Model.IsAvailable ? "Yes" : "No")</p>
+        <p><strong>Manufacturer:</strong> @Model.ManufacturerName</p>
+
+        <a asp-controller="Sweet" asp-action="Index" class="btn btn-secondary">
+            Back
+        </a>
+    </div>
+</div>
