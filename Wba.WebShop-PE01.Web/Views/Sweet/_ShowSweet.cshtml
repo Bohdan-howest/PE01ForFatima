@@ -1,0 +1,20 @@
+﻿@model SweetShowSweetViewModel
+
+<div class="card h-100">
+    <img src="~/images/@Model.SweetImage"
+         class="card-img-top"
+         style="height: 250px; object-fit: cover;"
+         alt="@Model.Name">
+
+    <div class="card-body d-flex flex-column">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text">€@Model.Price</p>
+
+        <a asp-controller="Sweet"
+           asp-action="Details"
+           asp-route-id="@Model.Id"
+           class="btn btn-primary mt-auto">
+            View details
+        </a>
+    </div>
+</div>
