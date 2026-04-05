@@ -20,3 +20,22 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+.shop-card {
+    height: 100%;
+}
+
+.shop-card-img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.shop-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.shop-card .btn {
+    margin-top: auto;
+    width: 100%;
+}

@@ -6,6 +6,15 @@
 
 <h1>@Model.Name</h1>
 
-<p><strong>Country:</strong> @Model.Country</p>
+<div class="card mt-4" style="max-width: 500px;">
+    <div class="card-body">
+        <h4 class="card-title">@Model.Name</h4>
+        <p class="card-text"><strong>Country:</strong> @Model.Country</p>
 
-<a asp-controller="Manufacturer" asp-action="Index" class="btn btn-secondary">Back</a>
+        <a asp-controller="Manufacturer"
+           asp-action="Index"
+           class="btn btn-secondary">
+            Back
+        </a>
+    </div>
+</div>
