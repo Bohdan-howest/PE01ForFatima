@@ -36,7 +36,7 @@ namespace Wba.WebShop.Core.Repositories
                     Flavor = "White chocolate", 
                     Price = 10m, 
                     IsAvailable = true,
-                    SweetImage = "rafaello.jpg",
+                    SweetImage = "raffaello.jpg",
                     Manufacturer = _manufacturerRepository.Manufacturers.FirstOrDefault(m => m.Id == 3)
                 },
                 new Sweet
