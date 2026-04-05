@@ -6,10 +6,10 @@
 
 <h1>Sweets</h1>
 
-<div class="row">
+<div class="row mt-4">
     @foreach (var sweet in Model.SweetList)
     {
-        <div class="col-md-4 mb-3">
+        <div class="col-md-4 mb-4">
             <partial name="_ShowSweet" model="sweet" />
         </div>
     }
